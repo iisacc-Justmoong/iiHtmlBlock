@@ -1,0 +1,62 @@
+{
+  "format": "iisacc.agent-document-index",
+  "schema_version": 1,
+  "project": {
+    "id": "urn:iisacc:project:SDK%2FiiHtmlBlock",
+    "name": "iiHtmlBlock",
+    "root": "SDK/iiHtmlBlock",
+    "kind": "sdk"
+  },
+  "documentation_root": "Docs",
+  "agent_schema": "Docs/agent-document.schema.json",
+  "documents": [
+    {
+      "document_id": "urn:iisacc:document:b52d5a84b475ac87a75499608e3154b64346d3ec3ce144b2cd17195084f032d5",
+      "source": "AGENT.md",
+      "agent_json": "Docs/entrypoints/AGENT.agent.json",
+      "source_sha256": "f3040fa06ae628d3d39a1388d2b8c9a19beb399c6d10073bb87c8d31c7bc3ecf",
+      "role": "instructions"
+    },
+    {
+      "document_id": "urn:iisacc:document:50485156a4e8005bd578b94a5aefdd1ac889b83597809c7b062d15ac3930bbad",
+      "source": "AGENTS.md",
+      "agent_json": "Docs/entrypoints/AGENTS.agent.json",
+      "source_sha256": "561b318095b94e7f79048b86dfa9fbfda1fc311beec576d9edcf92b37d77c933",
+      "role": "instructions"
+    },
+    {
+      "document_id": "urn:iisacc:document:ff78d4c6af09393880da67eda0f42ce0fbc99382eeeba8c0a65ca23afc9bee00",
+      "source": "README.md",
+      "agent_json": "Docs/entrypoints/README.agent.json",
+      "source_sha256": "a8d0b07c2a9b74c6b4ac8fbc9fb6def31222e60baec33dc6e858a19305636611",
+      "role": "overview"
+    },
+    {
+      "document_id": "urn:iisacc:document:fb21d948499bb91988ea8c343bb39fcfa8f3775880b5839ed6b47afb557312d9",
+      "source": "Docs/License.md",
+      "agent_json": "Docs/License.agent.json",
+      "source_sha256": "2dfce2702a756ba22baeff12f1e352c68bee469599a79045cd8eb25a48697794",
+      "role": "guide"
+    },
+    {
+      "document_id": "urn:iisacc:document:0801e8f8d7f7ef97b14459c005372ec135030b49baa2700fdd9b78ede4e71058",
+      "source": "Docs/install.md",
+      "agent_json": "Docs/install.agent.json",
+      "source_sha256": "719df007a5066660d19100c02464b89f443b1ebbc265ba7c47b6aa6b1b7ec755",
+      "role": "guide"
+    }
+  ],
+  "layout": {
+    "human_entry": "README.md",
+    "agent_entry": "AGENT.md",
+    "human_format": "markdown",
+    "agent_format": "structured_json",
+    "source_authority": "markdown"
+  },
+  "provenance": {
+    "generator": "codex-document-projection",
+    "version": "1.0.0",
+    "profile": "lossless-blocks-v1",
+    "derived": true
+  }
+}
