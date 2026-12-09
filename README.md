@@ -109,10 +109,16 @@ The copyright notice is `Copyright (c) 2026 iisacc`. Attribution for this
 distribution is in [NOTICE](NOTICE). The Korean statement of the same policy
 is [Docs/License.md](Docs/License.md).
 
-Every iiSDK module under SDK is Apache-2.0. iisacc products under Product
-are licensed under the GNU Affero General Public License
-(AGPL-3.0-or-later).
-
 Third-party and vendored code, libraries, fonts, tools, and model weights
 keep their original licenses. External libraries, including Qt, keep the
 license of the installation or notice that accompanies them.
+
+
+Structured agent documentation: [Docs/agent-index.json](Docs/agent-index.json).
+
+---
+수정: Codex (GPT-6) · 2026-12-09 21:56 KST · iiHtmlBlock 라이선스 고지와 설치 계약 정리
+
+## 작성·변경 기록
+
+- 변경: Codex | 2026-12-09T21:56:07+09:00 | iiHtmlBlock 라이선스 고지와 설치 계약 정리

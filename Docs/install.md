@@ -149,3 +149,10 @@ ctest --test-dir build --output-on-failure
 Use `-DIIHTMLBLOCK_BUILD_SHARED=OFF` when linking against a static iiXml package.
 This avoids exporting iiXml symbols again from an intermediate MinGW DLL.
 Shared libraries remain the default; WebAssembly always uses static linkage.
+
+---
+수정: Codex (GPT-6) · 2026-12-09 21:56 KST · iiHtmlBlock 라이선스 고지와 설치 계약 정리
+
+## 작성·변경 기록
+
+- 변경: Codex | 2026-12-09T21:56:07+09:00 | iiHtmlBlock 라이선스 고지와 설치 계약 정리

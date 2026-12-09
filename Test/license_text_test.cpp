@@ -103,8 +103,8 @@ int main() {
     ExpectContains(notice, "https://github.com/iisacc-Justmoong",
         "NOTICE must name the distribution owner.");
     ExpectContains(notice, "Apache License", "NOTICE must identify Apache-2.0.");
-    ExpectContains(notice, "AGPL-3.0-or-later",
-        "NOTICE must keep the product AGPL policy.");
+    ExpectNotContains(notice, "products under Product are licensed under the GNU Affero",
+        "NOTICE must not impose a product-wide license policy.");
 
     ExpectContains(readme, "SPDX-License-Identifier: Apache-2.0",
         "README must identify Apache-2.0.");
@@ -121,8 +121,8 @@ int main() {
         "Docs/License.md must identify Apache-2.0.");
     ExpectContains(korean, "Copyright (c) 2026 iisacc",
         "Docs/License.md must state the copyright line.");
-    ExpectContains(korean, "AGPL-3.0-or-later",
-        "Docs/License.md must keep the product AGPL policy.");
+    ExpectNotContains(korean, "iisacc 제품은 GNU Affero General",
+        "The module license must not impose a product-wide license policy.");
 
     ExpectContains(cmake_lists, "set(iiHtmlBlock_SPDX_LICENSE \"Apache-2.0\")",
         "CMakeLists.txt must record the package SPDX identifier.");
